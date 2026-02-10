@@ -1,0 +1,22 @@
+# .NET Core & .NET Standard
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.lock.json
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Output folders
+output/
+output_temp/
+output_single/
+
+# Logs
+*.log
